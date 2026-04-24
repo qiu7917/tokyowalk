@@ -1,0 +1,340 @@
+@use 'mixin' as m;
+
+
+.container {
+    max-width: 1060px;
+    margin: 0 auto;
+    padding: 0 30px;
+
+    @include m.sp {
+        padding: 0 15px;
+    }
+}
+
+.br-sp {
+    display: none;
+
+    @include m.tab {
+        display: block;
+    }
+}
+
+.br-sp2 {
+    display: none;
+
+    @include m.sp {
+        display: block;
+    }
+}
+
+.br-pc {
+    display: block;
+
+    @include m.tab {
+        display: none;
+    }
+}
+
+.space-sp {
+    display: none;
+
+    @include m.tab {
+        display: block;
+    }
+}
+
+.space-pc {
+    display: inline-block;
+
+    @include m.tab {
+        display: none;
+    }
+}
+
+.application-btn {
+    width: calc(100% - 60px);
+    margin: 0 auto;
+    height: 100px;
+    background-color: #e66045;
+    display: flex;
+    align-items: center;
+    border-radius: 8px;
+    margin-bottom: 30px;
+
+    @include m.tab {
+        width: 100%;
+        height: 100px;
+        margin-bottom: 15px;
+    }
+
+    @include m.sp {
+        height: 80px;
+    }
+
+    a {
+        color: #FFFFFF;
+        text-align: center;
+        line-height: 100px;
+        width: 100%;
+        padding: 0 10px;
+        font-size: 26px;
+        font-weight: bold;
+
+        @include m.tab {
+            font-size: 24px;
+        }
+
+        @include m.sp {
+            font-size: 18px;
+            line-height: 80px;
+        }
+    }
+}
+
+.terms-btn {
+    width: calc(100% - 60px);
+    margin: 0 auto;
+    height: 100px;
+    background-color: #00a683;
+    display: flex;
+    align-items: center;
+    border-radius: 8px;
+
+    @include m.tab {
+        width: 100%;
+        height: 100px;
+    }
+
+    @include m.sp {
+        height: 80px;
+    }
+
+    a {
+        color: #FFFFFF;
+        text-align: center;
+        width: 100%;
+        padding: 9px 10px;
+
+        @include m.sp {
+            font-size: 11px;
+        }
+
+        span {
+            font-size: 24px;
+            font-weight: bold;
+            margin-bottom: 15px;
+
+            @include m.sp {
+                font-size: 18px;
+            }
+        }
+    }
+}
+
+
+.guideline {
+    .guideline-title {
+        background-color: #257b99;
+        height: 90px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-radius: 12px 12px 0 0;
+        margin-bottom: 50px;
+
+        h3 {
+            color: #FFFFFF;
+            font-size: 26px;
+            font-weight: bold;
+
+            @include m.sp {
+                font-size: 22px;
+            }
+        }
+    }
+
+    .guideline-inner {
+        padding: 0 55px 80px 55px;
+
+        @include m.tab {
+            padding: 0 10px 30px 10px;
+        }
+
+        .guideline-flex {
+            display: flex;
+            gap: 10px;
+
+            @include m.tab {
+                flex-direction: column;
+                align-items: center;
+                gap: 20px;
+            }
+
+            .column-left {
+                width: 200px;
+            }
+
+            .column-right {
+                width: calc(100% - 200px);
+
+                @include m.tab {
+                    width: 100%;
+                }
+
+                .guideline-item {
+                    margin-bottom: 30px;
+
+                    @include m.tab {
+                        margin-bottom: 60px;
+                    }
+
+                    .box {
+                        margin-bottom: 20px;
+                    }
+                }
+            }
+
+            .blue-box,
+            .white-blue-box,
+            .white-orange-box,
+            .orange-box {
+                width: 100%;
+                text-align: center;
+                padding: 6px 0;
+                border: 1px solid;
+                border-radius: 4px;
+                font-size: 18px;
+                box-sizing: border-box;
+
+                @include m.tab {
+                    width: 100%;
+                }
+
+                @include m.sp {
+                    font-size: 16px;
+                }
+            }
+
+            .blue-box {
+                background-color: #257b99;
+                color: #FFFFFF;
+                font-weight: bold;
+            }
+
+            .white-blue-box {
+                border: 1px solid #257b99;
+                color: #257b99;
+                font-weight: bold;
+            }
+
+            .orange-box {
+                background-color: #e66045;
+                color: #FFFFFF;
+                font-weight: bold;
+            }
+
+            .white-orange-box {
+                border: 1px solid #e66045;
+                color: #e66045;
+                font-weight: bold;
+            }
+
+            .guideline-text-big,
+            .guideline-text-big-red {
+                font-size: 18px;
+                font-weight: bold;
+
+                @include m.sp {
+                    font-size: 16px;
+                }
+            }
+
+
+            .guideline-text-small,
+            .guideline-text-small-orange,
+            .guideline-text-small-red {
+                font-size: 16px;
+
+                @include m.sp {
+                    font-size: 14px;
+                }
+            }
+
+            .guideline-text-big,
+            .guideline-text-small {
+                color: #257b99;
+            }
+
+            .guideline-text-small-orange {
+                color: #e66045;
+            }
+
+            .guideline-text-big-red,
+            .guideline-text-small-red {
+                color: #e7304f;
+            }
+
+            .guideline-text-big {
+                display: block;
+                margin-bottom: 10px;
+            }
+
+            .guideline-text-big-date {
+                margin-bottom: 0;
+            }
+
+            .guideline-text-big-red {
+                margin-bottom: 10px;
+            }
+
+            a {
+                display: block;
+                text-decoration: underline;
+            }
+
+            ul {
+                margin-left: 1rem;
+
+                li {
+                    position: relative;
+
+                    &::before {
+                        content: "・";
+                        position: absolute;
+                        top: 0;
+                        left: -1rem;
+                    }
+                }
+            }
+
+            .guideline-kome {
+                margin-left: 1rem;
+
+                li {
+                    position: relative;
+
+                    &::before {
+                        content: "※";
+                        position: absolute;
+                        top: 0;
+                        left: -1rem;
+                    }
+                }
+            }
+
+            dl {
+                .guideline-dl-item {
+                    display: flex;
+
+                    dt {
+                        width: 115px;
+                    }
+
+                    dd {
+                        flex: 1;
+                    }
+                }
+            }
+        }
+    }
+}

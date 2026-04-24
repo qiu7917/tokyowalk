@@ -1,0 +1,201 @@
+@use 'mixin' as m;
+
+
+// =====main===================================
+
+.page-title-terms {
+    margin-bottom: 20px;
+
+    .faq-mv {
+        padding-top: 50px;
+
+        @include m.tab {
+            display: none;
+        }
+    }
+
+    .faq-mv-sp {
+        display: none;
+
+        @include m.tab {
+            display: block;
+        }
+    }
+}
+
+
+// =====terms===================================
+
+.terms-title {
+    background-color: #46c8a2;
+    height: 90px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 12px 12px 0 0;
+
+    .terms-head {
+        font-size: 24px;
+        font-weight: bold;
+        color: #FFFFFF;
+    }
+}
+
+.terms-inner {
+    background-color: #eeefe1;
+    border-radius: 12px;
+    padding: 30px;
+    margin-bottom: 100px;
+
+    @include m.sp {
+        padding: 30px 15px;
+    }
+
+    .terms-items {
+        background-color: #FFFFFF;
+        padding: 30px;
+
+        @include m.sp {
+            padding: 30px 15px;
+        }
+
+        .terms-text-top {
+            font-size: 20px;
+            font-weight: bold;
+            text-align: center;
+            margin-bottom: 30px;
+
+            @include m.sp {
+                font-size: 18px;
+            }
+        }
+
+        .privacy {
+            margin-bottom: 40px;
+        }
+
+        .terms-list {
+            @include m.sp {
+                font-size: 14px;
+            }
+
+            .terms-item {
+                .terms-item-title {
+                    position: relative;
+                    padding-left: 1.5rem;
+
+                    &::before {
+                        position: absolute;
+                        top: 0;
+                        left: 0;
+                    }
+                }
+
+                .terms-item-title-1 {
+                    &::before {
+                        content: "1.";
+                    }
+                }
+
+                .terms-item-title-2 {
+                    &::before {
+                        content: "2.";
+                    }
+                }
+
+                .terms-item-title-3 {
+                    &::before {
+                        content: "3.";
+                    }
+                }
+
+                .terms-item-list {
+                    .terms-item-child {
+                        margin-bottom: 20px;
+
+                        .child-title {
+                            position: relative;
+                            padding-left: 2rem;
+
+                            &::before {
+                                position: absolute;
+                                top: 0;
+                                left: 0;
+                            }
+                        }
+
+                        .child-title-1 {
+                            &::before {
+                                content: "( 1 )";
+                            }
+                        }
+
+                        .child-title-2 {
+                            &::before {
+                                content: "( 2 )";
+                            }
+                        }
+
+                        .child-title-3 {
+                            &::before {
+                                content: "( 3 )";
+                            }
+                        }
+
+                        .child-text {
+                            margin: 0 0 1rem 1rem;
+
+                            .child-text-red {
+                                color: #e66045;
+                            }
+
+                            dl {
+                                display: flex;
+
+                                dt {
+                                    width: 12em;
+                                }
+
+                                dd {
+                                    width: calc(100% - 12em);
+                                }
+                            }
+                        }
+
+                        dl.child-text {
+                            display: flex;
+
+                            @include m.sp {
+                                flex-direction: column;
+                            }
+                        }
+
+                        ul.child-text-circle {
+                            padding-left: 1em;
+                            text-indent: -1em;
+                        }
+
+                        .child-text-disc {
+                            li {
+                                counter-increment: sub-counter;
+                                position: relative;
+                                padding-left: 1rem;
+
+                                &::before {
+                                    content: "・";
+                                    position: absolute;
+                                    top: 0;
+                                    left: 0;
+                                }
+                            }
+                        }
+
+                        .terms-attention {
+                            margin: 0 0 20px 0;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

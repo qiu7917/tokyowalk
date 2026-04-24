@@ -1,0 +1,25 @@
+@use 'mixin' as m;
+
+body {
+    font-size: 100%;
+    color: #333333;
+    height: 100%;
+    font-family: 'M PLUS 1p', sans-serif;
+    font-weight: 400;
+    overflow-x: hidden;
+}
+
+img {
+    vertical-align: bottom;
+    width: 100%;
+}
+
+a {
+    text-decoration: none;
+    color: #333333;
+    display: inline-block;
+}
+
+li {
+    list-style: none;
+}

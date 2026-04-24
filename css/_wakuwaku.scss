@@ -1,0 +1,145 @@
+@use 'mixin' as m;
+
+
+// =====main===================================
+
+.page-title-wakuwaku {
+    padding-top: 50px;
+    margin-bottom: 20px;
+
+
+    @include m.tab {
+        padding-top: 0;
+    }
+
+    .wakuwaku-main_mv {
+        @include m.tab {
+            display: none;
+        }
+    }
+
+    .wakuwaku-main_mv-sp {
+        display: none;
+
+        @include m.tab {
+            display: block;
+        }
+    }
+}
+
+// =====first===================================
+
+.wakuwaku-first {
+    background-color: #e8f2ad;
+    padding-bottom: 50px;
+    margin-bottom: 50px;
+    border-radius: 12px;
+    z-index: -1;
+
+    @include m.tab {
+        padding-bottom: 20px;
+    }
+
+    .wakuwaku-first-img-pc {
+        margin-bottom: 40px;
+
+        @include m.tab {
+            display: none;
+        }
+    }
+
+    .wakuwaku-first-img-sp {
+        display: none;
+
+        @include m.tab {
+            display: block;
+        }
+
+        .wakuwaku-sp-inner {
+            width: calc(100% - 40px);
+            height: 100%;
+            margin: 20px;
+            background-color: #fffaf3;
+            padding: 15px;
+
+            @include m.sp { 
+                width: calc(100% - 30px);
+                margin: 15px;
+            }
+
+            .wakuwaku-first-img-sp-img {
+                display: block;
+                margin: 0 auto 40px auto;
+            }
+        }
+    }
+}
+
+// =====second===================================
+
+.wakuwaku-second {
+    background-color: #c0f6ff;
+    padding-bottom: 50px;
+    margin-bottom: 50px;
+    border-radius: 12px;
+    z-index: -1;
+
+    @include m.tab {
+        padding-bottom: 20px;
+    }
+
+    .wakuwaku-second-img-pc {
+        margin-bottom: 40px;
+
+        @include m.tab {
+            display: none;
+        }
+    }
+
+    .wakuwaku-second-img-sp {
+        display: none;
+
+        @include m.tab {
+            display: block;
+        }
+
+        .wakuwaku-sp-inner {
+            width: calc(100% - 40px);
+            height: 100%;
+            margin: 20px;
+            background-color: #fffaf3;
+            padding: 15px;
+
+            @include m.sp {
+                width: calc(100% - 30px);
+                margin: 15px;
+            }
+
+            .wakuwaku-second-img-sp-img {
+                display: block;
+                margin: 0 auto 40px auto;
+            }
+        }
+    }
+
+
+}
+
+.wakuwaku-first,
+.wakuwaku-second {
+    .wakuwaku-btn {
+        @include m.tab {
+            display: none;
+        }
+
+        .application-btn,
+        .terms-btn {
+            width: calc(100% - 160px);
+        }
+    }
+}
+
+
+// =====guideline===================================
+
+// _ulils.scssに記載

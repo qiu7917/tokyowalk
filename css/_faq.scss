@@ -1,0 +1,134 @@
+@use 'mixin' as m;
+
+
+// =====main===================================
+
+.page-title-faq {
+    margin-bottom: 20px;
+
+    .faq-mv {
+        padding-top: 50px;
+
+        @include m.tab {
+            display: none;
+        }
+    }
+
+    .faq-mv-sp {
+        display: none;
+
+        @include m.tab {
+            display: block;
+        }
+    }
+}
+
+// =====faq===================================
+
+.faq-title {
+    background-color: #46c8a2;
+    height: 90px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 12px 12px 0 0;
+    font-size: 24px;
+    font-weight: bold;
+    color: #FFFFFF;
+}
+
+.faq-inner {
+    background-color: #eeefe1;
+    border-radius: 0 0 12px 12px;
+    padding: 30px;
+    margin-bottom: 100px;
+
+    @include m.sp {
+        padding: 30px 15px 15px 15px;
+    }
+
+    .faq-items {
+        background-color: #FFFFFF;
+        padding: 30px;
+
+        @include m.tab {
+            padding: 30px 30px 0 30px;
+        }
+
+        @include m.tab {
+            padding: 30px 15px 0 15px;
+        }
+
+        .faq-wakuwaku,
+        .faq-common {
+            margin-bottom: 50px;
+        }
+
+        .green-box {
+            p {
+                height: 40px;
+                max-width: 250px;
+                text-align: center;
+                font-weight: bold;
+                line-height: 40px;
+                background-color: #46c8a2;
+                color: #FFFFFF;
+                border-radius: 4px;
+                margin: 0 0 10px 0;
+
+                @include m.tab {
+                    margin: 0 auto 10px auto;
+                }
+            }
+        }
+
+        .faq-item {
+            padding: 30px 0;
+            border-bottom: 1px solid #46c8a2;
+
+            &:last-child {
+                border-bottom: none;
+            }
+
+            .question {
+                display: flex;
+                margin-bottom: 10px;
+
+                @include m.sp {
+                    font-size: 14px;
+                }
+
+                &::before {
+                    content: url(../img/faq/faq_Q.png);
+                    height: 20px;
+                    width: 20px;
+                    margin: 3px 10px 0 0;
+                }
+            }
+
+            .answer {
+                display: flex;
+
+                @include m.sp {
+                    font-size: 14px;
+                }
+
+                &::before {
+                    content: url(../img/faq/faq_A.png);
+                    height: 20px;
+                    width: 20px;
+                    margin: 3px 10px 0 0;
+                }
+
+
+                .answer-text {
+                    ul {
+                        li {
+                            list-style: inside "・";
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
